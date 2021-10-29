@@ -4,6 +4,7 @@ requires = [
     "cython",
     "numpy",
     "setuptools >= 35.0.2",
+    "versioneer",
     "wheel",
 ]
 build-backend = "setuptools.build_meta"
